@@ -1,0 +1,56 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    perspective: 1000px; 
+}
+.cube{
+    width: 300px;
+    height: 300px;
+    animation: cubeanimation 8s infinite linear;
+    position: relative;
+    transform-style: preserve-3d;
+}
+@keyframes cubeanimation{
+    100%{
+        transform: rotateX(360deg) rotateY(360deg);
+    }
+}
+.cube>div{
+    width: 300px;
+    height: 300px;
+    opacity: 0.9;
+    border-radius: 7px;
+    position: absolute;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.left{
+    background-color: red;
+    transform: rotateY(90deg) translateZ(150px);
+}
+.right{
+    background-color: green;
+    transform: rotateY(90deg) translateZ(-150px);
+}
+.top{
+    background-color: yellow;
+    transform: rotateX(90deg) translateZ(150px);
+}
+.bottom{
+    background-color:whitesmoke;
+    transform: rotateX(90deg) translateZ(-150px);
+}
+.front{
+    background-color: blue;
+    transform:translateZ(-150px);
+}
+.back{
+    background-color: orange;
+    transform:translateZ(150px);
+}
+.child{
+    border: 1px solid black;
+}

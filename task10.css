@@ -1,0 +1,122 @@
+body {
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  width: 400px;
+  height: 250px;
+  border-radius: 20px;
+  background: radial-gradient(circle, rgba(255,255,255,0.2) 1px, transparent 1px),
+              linear-gradient(to right,  #e0e0e0, #d3d3d3);
+  background-size: 6px 6px;
+  position: relative;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  box-sizing: border-box;
+  color: white;
+}
+
+.curve {
+  position: absolute;
+  top: -100px;
+  left: 230px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  width: 600px;
+  height: 600px;
+}
+
+.shadow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: transparent;
+}
+
+.platinum {
+  font-size: 28px;
+  text-transform: lowercase;
+  margin-bottom: 10px;
+}
+
+.chip {
+  width: 50px;
+  height: 40px;
+  background-image: url('https://i.ibb.co/NZ3GkkW/chip.png');
+  background-size: cover;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.debit {
+  position: absolute;
+  top: 80px;
+  right: 30px;
+  font-size: 22px;
+  text-transform: lowercase;
+  color: white;
+}
+
+.wifi {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  font-size: 28px;
+  color: white;
+}
+
+.details {
+  position: absolute;
+  bottom: 80px;
+  left: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.validity {
+  position: absolute;
+  bottom: 35px;
+  left: 20px;
+  font-size: 12px;
+  color: white;
+}
+
+.validity .date {
+  font-size: 25px;
+  margin-top: 2px;
+}
+
+.cardholder {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+.c1, .c2 {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 20px;
+}
+
+.c1 {
+  background-color: red;
+  right: 60px;
+  z-index: 1;
+}
+
+.c2 {
+  background-color: orange;
+  right: 40px;
+  z-index: 2;
+}

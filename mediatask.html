@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <style>
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            height: 100px;
+            background-color: aliceblue;
+        }
+        .nav-left {
+            display: flex;
+            flex-direction: column;
+            padding-left: 70px;
+        }
+        .nav-right {
+            display: block;
+            gap: 5px;
+        }
+        .nav-bars{
+            display: none;
+            padding-right: 50px;
+        }
+        @media(max-width:1000px){
+            .nav-right{
+                display: none;
+            }
+            .nav-bars{
+                display: block;
+            }
+        }
+    </style>
+    <body>
+        <div class="nav">
+            <div class="nav-left">Logo</div>
+            <div class="nav-right">My Maya</div>
+            <div class="nav-right">Owl Code</div>
+            <div class="nav-right">APT Logic</div>
+            <div class="nav-right">Contact</div>
+            <div class="nav-right style=di">Login</div>
+            <div class="nav-bars"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </body>
+</html>

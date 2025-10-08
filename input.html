@@ -1,0 +1,111 @@
+<html>
+    <head>
+        <title>Input tags</title>
+    </head>
+    <body>
+        <!--input: self closing tag that gets data from user-->
+        <!--customization is to be done to the input tag to read different formats of data(datatype)-->
+        <!--input type="text":any kind of data format can be accepted-->
+        <!--label: gives purpose for the input box-->
+        <label>Enter Username:</label>
+        <input type="text"/>
+        <br/><br/>
+        <!--placeholder: similar to label but inside the input box-->
+        <input type="text" placeholder="Enter Name"/>
+        <br/><br/>
+        <!--type="number": no other character than number can be accepted-->
+        <input type="number" placeholder="Enter mobile number"/>
+        <br/><br/>
+        <!--type="password": allows to hide(get dots) in place of text-->
+        <input type="password" placeholder="Enter Password"/>
+        <br/><br/>
+
+        <!--type="radio": allows radio buttons(meant for uniselection)-->
+        <input type="radio"/>
+        <label>B.Tech</label>
+        <input type="radio"/>
+        <label>Degree</label>
+        <input type="radio"/>
+        <label>Others</label>
+        <br/><br/>
+        <!--Grouping radio buttons so that it doesnot allow user to select more than 1-->
+        <input type="radio" name="Gender"/>
+        <label>Male</label>
+        <input type="radio" name="Gender"/>
+        <label>Female</label>
+        <input type="radio" name="Gender"/>
+        <label>Other</label>
+        <br/><br/>
+
+        <!--radio buttons donot allow to deselect any option(until user selects anyother option once if any choosen).
+        Whereas checkbox allows deselection.-->
+
+        <!--checkbox: allows to choose multiple options-->
+        <input  type="checkbox"/>
+        <label>C</label>
+        <input  type="checkbox"/>
+        <label>C++</label>
+        <input  type="checkbox"/>
+        <label>Java</label>
+        <input  type="checkbox"/>
+        <label>Python</label>
+        <br/><br/>
+
+        <!--type="date":allows to enter/select date-->
+        <input type="date"/>
+        <!--month: allows to enter/select only month-->
+        <input type="month"/>
+        <!--week: allows to enter/select only week-->
+        <input type="week"/>
+        <br/><br/>
+
+        <!--file: allows to upload files-->
+        <input type="file"/>
+
+        <!--color: allows to pick color-->
+        <input type="color"/>
+
+        <!--range: choose range (like sound bar)-->
+        <input type="range"/>
+        <br/><br/>
+
+        <!--textarea: used to enter long texts/multiple line text-->
+        <textarea>Enter Address</textarea>
+        <textarea placeholder="Enter Address"></textarea>
+
+        <!--form: all inputs that belong to same group or form are to be written in the form.-->
+        <form>
+            <input type="text" placeholder="Enter Username" required/>
+            <input type="text" placeholder="Enter Name" minlength="6"/>
+            <input type="number" placeholder="Enter Mobile Number" min="100" max="1000"/>
+            <input type="password" placeholder="Enter Password" minlength="8"/>
+            <input type="range" min="0" max="100"/>
+            <input type="submit"/>
+        </form>
+        
+        <!--select tag: used to get dropdown options when we hover over the box-->
+        <select>
+            <!--<option></option>-->
+            <option>Apple</option>
+            <option selected>Banana</option>
+            <option>Grapes</option>
+            <option disabled>Orange</option>
+            <option>Watermelon</option>
+            <!--By default we are getting the first option being shown in the box.-->
+            <!--selected attribute will allow to display any other option -->
+            <!--disabled attribute allows to disable any options(user cannot select)-->
+        </select>
+        <select>
+            <option selected disabled>Choose Vegetable</option>
+            <option>Carrot</option>
+            <option>Potato</option>
+            <option>Tomato</option>
+        </select><br/><br/>
+        <form>
+            <input type="text" placeholder="Enter Username"/>
+            <input type="text" placeholder="Enter Password"/>
+            <input type="submit"/>
+            <input type="reset"/>
+        </form>
+    </body>
+</html>

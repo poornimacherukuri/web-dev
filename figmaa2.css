@@ -1,0 +1,243 @@
+/* Base Styles */
+body {
+    margin: 0px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.inter {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/* Navigation Bar */
+.nav {
+    width: 100%;
+    height: 152px;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+    font-size: 15px;
+    box-shadow: 1px 1px 2px 2px rgb(229, 229, 229);
+    padding: 0 40px;
+    background-color: white;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.right {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Navigation Links */
+.home,
+.skills,
+.s1,
+.s2,
+.s3,
+.s4 {
+    height: 37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home {
+    width: 68px;
+    background-color: #ffb400;
+    border-radius: 4px;
+}
+
+.skills {
+    width: 35px;
+}
+
+.s1 {
+    width: 67px;
+}
+
+.s2 {
+    width: 55px;
+}
+
+.s3 {
+    width: 125px;
+}
+
+.s4 {
+    width: 54px;
+}
+
+/* Hero Section */
+.mid {
+    width: 100%;
+    height: 630px;
+    position: relative;
+    overflow: hidden;
+}
+
+.text1 {
+    position: absolute;
+    bottom: 450px;
+    left: 150px;
+    font-weight: 700;
+    font-size: 60px;
+}
+
+.text2 {
+    position: absolute;
+    bottom: 330px;
+    left: 150px;
+    font-weight: 400;
+    font-size: 20px;
+    color: #767676;
+}
+
+.mid button {
+    width: 150px;
+    height: 50px;
+    background-color: #ffb400;
+    border: none;
+    position: absolute;
+    bottom: 180px;
+    left: 150px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.mid img {
+    position: absolute;
+    right: 0px;
+    bottom: 70px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Projects Section */
+.projects {
+    width: 100%;
+    height: 600px;
+    background-color: aliceblue;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+    .nav {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .right {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .text1 {
+        font-size: 48px;
+        left: 100px;
+        bottom: 420px;
+    }
+
+    .text2 {
+        font-size: 18px;
+        left: 100px;
+        bottom: 310px;
+    }
+
+    .mid button {
+        left: 100px;
+        bottom: 160px;
+    }
+
+    .mid img {
+        width: 350px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .text1 {
+        font-size: 36px;
+        left: 50px;
+        bottom: 400px;
+    }
+
+    .text2 {
+        font-size: 16px;
+        left: 50px;
+        bottom: 290px;
+    }
+
+    .mid button {
+        width: 130px;
+        height: 45px;
+        font-size: 14px;
+        left: 50px;
+        bottom: 140px;
+    }
+
+    .mid img {
+        width: 280px;
+    }
+
+    .nav {
+        font-size: 14px;
+    }
+
+    .right {
+        gap: 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .text1 {
+        font-size: 28px;
+        left: 30px;
+        bottom: 370px;
+    }
+
+    .text2 {
+        font-size: 14px;
+        left: 30px;
+        bottom: 270px;
+    }
+
+    .mid button {
+        width: 120px;
+        height: 40px;
+        font-size: 13px;
+        left: 30px;
+        bottom: 120px;
+    }
+
+    .mid img {
+        width: 200px;
+        bottom: 40px;
+    }
+
+    .nav {
+        font-size: 13px;
+    }
+
+    .right {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .logo img {
+        height: 40px;
+    }
+}

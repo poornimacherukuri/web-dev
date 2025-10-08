@@ -1,0 +1,97 @@
+/* Text-alignment: text-align,text-align-last,direction
+text-align(left,right,center,justify)
+text-align-last(left,right,center,justify)-->lastline text
+direction(ltr,rtl)*/
+.para{
+    text-align: center;
+}
+.para-1{
+    text-align: right;
+}
+.para-2{
+    text-align: justify;
+}
+.para-3{
+    text-align-last: right;
+}
+.para-4{
+    text-align: right;
+    text-align-last: left;
+}
+.para-5{
+    direction: rtl;/*by default direction is left  to right*/
+}
+
+/*Text-decoration*/
+.para-6{
+    text-decoration-line:underline;
+}
+.para-7{
+        text-decoration-line: overline;
+}
+.para-8{
+    text-decoration-line: line-through;
+}
+.para-9{
+    text-decoration-line: underline overline line-through;
+}
+.para{
+    text-decoration-line: overline;
+    text-decoration-color: red;
+}
+.para-1{
+    text-decoration-line: underline;
+    text-decoration-color: violet;
+    text-decoration-style: dotted;
+}
+.para-2{
+    text-decoration-line: line-through;
+    text-decoration-color: aqua;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 5px;
+}
+.para-3{
+    text-decoration: underline purple dashed 3px;
+}
+.para-4{
+    text-decoration: double underline lightpink 2px;
+}
+
+/*Text transformations*/
+.para-1{
+    text-transform: uppercase;
+}
+.para{
+    text-transform: capitalize;
+}
+.para-2{
+    text-transform: lowercase;
+}
+
+/*Text spacing*/
+.lspace{
+    letter-spacing: 4px;/*spacing between letters*/
+}
+.wspace{
+    word-spacing: 5px;/*space between words*/
+}
+.lheight{
+    line-height: 30px;/*space between lines*/
+}
+.tindent{
+    text-indent: 30px;/*Indentation of first line*/
+}
+
+/*Text-shadow: horizontalspace verticalspace*/
+.tshad{
+    text-shadow: 2px 5px;
+}
+h1{
+    text-shadow: 1px 2px lightgreen;
+    text-transform: uppercase;
+}
+/*horizontalspace verticalspace blurness*/
+h2{
+    text-shadow: 2px 3px 5px lightpink;
+    text-transform: uppercase;
+}

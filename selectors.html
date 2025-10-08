@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <title>
+            Selectors
+        </title>
+        <style>
+            /* Universal selector: * */
+            *{
+                margin: 3px;
+                padding: 3px;
+            }
+            /*Class selector: . */
+            .myheader{
+                color:blueviolet; background-color: beige;
+            }
+            .card{
+                height: 200px;
+                width: 200px;
+                background-color: azure;
+                border: 1px solid red;
+            }
+            /*id: # */
+            #myheader2{
+                color: darkgreen;
+                background-color: cornsilk;
+            }
+            /*Group selector: apply same styles to multiple elements
+            without repeating the styles for each one*/
+            h5,h6,.group2{
+                color: blue;
+                background-color: blanchedalmond;
+            }
+            /*Nested selector*/
+            .container .innerchild span{
+                color: aqua;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 class="myheader">Thub</h1>
+        <h3>Technical Hub</h3>
+        <p class="myheader">Hello</p>
+        <div>Aditya</div>
+
+        <div class="card">
+            <img src="" alt="">
+            <p></p>
+            <p></p>
+        </div>
+        <div class="card">
+            <img src="" alt="">
+            <p></p>
+            <p></p>
+        </div>
+        <div class="card">
+            <img src="" alt="">
+            <p></p>
+            <p></p>
+        </div>
+        <div class="card">
+            <img src="" alt="">
+            <p></p>
+            <p></p>
+        </div>
+        <h2 id="myheader2">Poornima</h2>
+        <h5>Aditya</h5>
+        <h6>Engineering College</h6>
+        <p class="group">Hello this is a class</p>
+        
+        <div class="container">
+            <p class="innerchild">
+                <span>hello this is your inner child</span>
+            </p>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>Taskkk</title>
+    </head>
+    <style>
+        .side-bar{
+            display: flex;
+            flex-direction: column;
+            width: 200px;
+            height: 100%;
+            background-color: aliceblue;
+            position: absolute;
+            left: -200px;
+            top:0px;
+            transition: left 0.5s ease-out;
+        }
+        .side-bar div{
+            border-bottom: 1px solid black;
+            padding: 10px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .side-bar div:hover{
+            background-color: rgb(137, 187, 233);
+        }
+        .side-bar span{
+            width: fit-content;
+            font-size: 30px;
+            cursor: pointer;
+        }
+    </style>
+    <body style="margin: 0px; overflow: hidden;">
+        <button onclick="Open()">Menu</button>
+        <div class="side-bar">
+            <span onclick="Close()">&times;</span>
+            <div>Home</div>
+            <div>About</div>
+            <div>Contact</div>
+            <div>Pricing</div>
+            <div>Services</div>
+            <div>Bye</div>
+        </div>
+
+        <script>
+            function Close(){
+                document.getElementsByClassName("side-bar")[0].style= "left:-200px"
+            }
+            function Open(){
+                document.getElementsByClassName("side-bar")[0].style= "left:0px"
+            }
+        </script>
+    </body>
+</html>

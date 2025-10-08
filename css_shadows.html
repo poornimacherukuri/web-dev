@@ -1,0 +1,63 @@
+<html>
+    <head>
+        <title>Shadows</title>
+    </head>
+    <style>
+         /*box-shadow: 5parameters--> x,y,blurness,spreadingcolor*/
+        .b1{
+            width: 200px;
+            height: 200px;
+            border: 2px solid black;
+            box-shadow: 10px 10px 9px 5px black;
+        }
+        .b2{
+            width: 300px;
+            height: 300px;
+            position: relative;
+            top: 150px;
+            box-shadow: 3px 3px 3px 2px gray;
+        }
+        .b3{
+            width: 300px;
+            height: 300px;
+            position: relative;
+            top: 230px;
+            box-shadow: 0px 0px 25px 5px rgb(192,192,192);
+            border-radius: 10px;
+        }
+        .sun{
+            position: relative;
+            left: 740px;
+            top: -800px;
+            width: 350px;
+            height: 350px;
+            box-shadow: 0px 0px 70px 20px rgb(233,160,34);
+            background-color: rgb(242,185,57);
+            border-radius: 50%;
+        }
+        /*text-shadow: 4parameters--> x,y,blur,color*/
+        .t1{
+            width: 200px;
+            height: 200px;
+            font-size: 150px;
+            text-shadow: 20px 20px 5px pink;
+        }
+        .t2{
+            background-color: black;
+            width: 500px;
+            height: 350px;
+            text-align: center;
+            font-size: 50px;
+            color: white;
+            text-shadow: 10px 10px 15px rgb(247,221,19);
+        }
+    </style>
+    <body>
+        <div class="b1"></div>
+        <center><div class="b2"></div>
+        <div class="b3"></div></center>
+        <div class="sun"></div>
+        <div class="t1">P</div>
+        <div class="t2">Poornima</div>
+    </body>
+</html>

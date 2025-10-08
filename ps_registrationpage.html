@@ -1,0 +1,155 @@
+<html>
+<head>
+    <title>ClarifyMe Registration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Creepster&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Pacifico&family=Playpen+Sans+Hebrew:wght@100..800&family=Rowdies:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            background-color: rgb(223, 236, 247);
+        }
+        *{
+            box-sizing: border-box;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .nav{
+            width: 100%;
+            background-color: navy;
+        }
+        .rowdies-light{
+            font-family: "Rowdies", sans-serif;
+            font-weight: 300;
+            font-style: normal;
+            font-size: 50px;
+            color: white;
+            text-align: left;
+            padding: 15px 20px;
+        }
+        .aal{
+            text-align: left;
+            color: white;
+            padding-left: 20px;
+            font-size: 20px;
+        }
+        .playpen-sans-hebrew{
+            font-family: "Playpen Sans Hebrew", cursive;
+            font-optical-sizing: auto;
+            font-weight: 100;
+            font-style: normal;
+        }
+        .head{
+            width: 100%;
+            padding-top: 20px;
+            margin-bottom: 20px;
+        }
+       .heading {
+            width: 380px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            padding-top: 20px;
+            background-color: white;
+        }
+        .oswald-uniquifier {
+            font-family: "Oswald", sans-serif;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 60px;
+            color: black;
+        }
+        .dm-sans{
+            font-family: "DM Sans", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            color: black;
+        }
+        .name{
+            text-align: left;
+            padding-left: 15px;
+            padding-right: 15px;
+            margin-bottom: 10px;
+        }
+        input[type="text"]{
+            width: 100%;
+            height: 35px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        input[type="email"]{
+            width: 100%;
+            height: 35px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        select{
+            width: 100%;
+            height: 35px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        input[type="password"]{
+            width: 100%;
+            height: 35px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        .id{
+            text-align: left;
+            padding-left: 15px;
+            padding-right: 15px;
+            margin-bottom: 10px;
+        }
+        .button.dm-sans button {
+            background-color: navy;
+            color: white;
+            font-size: 20px;
+            padding: 12px 24px;
+            border-radius: 10px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            width: 80%;
+            border-color: navy;
+            border: none;
+        }
+        .button.dm-sans button:hover{
+            background-color: rgb(26, 26, 194);
+        }
+        .loginlink{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav rowdies-light">ClarifyMe
+            <div class="aal playpen-sans-hebrew">Ask.Answer.Learn.</div>
+        </div>
+        <div class="head oswald-uniquifier container">Register</div>
+        <form class="heading">
+            <div class="name dm-sans"><label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required></div>
+            <div class="id dm-sans"><label>Email</label>
+                <input type="email" placeholder="Enter your college email" required></div>
+            <div class="id dm-sans"><label>Roll number or Employee id</label>
+                <input type="text" placeholder="Enter your Roll number or Employee id" required></div>
+            <div class="id dm-sans"><label>Role</label>
+                <select required><option value="" disabled selected>Select Your Role</option><option>Student</option><option>Faculty</option></select></div>
+            <div class="id dm-sans"><label>Password</label>
+                <input type="password" placeholder="Create a password" required></div>
+            <div class="id dm-sans"><label>Confirm Password</label>
+                <input type="password" placeholder="Enter your password" required></div>
+            <div class="button dm-sans container"><button type="submit">Register</button></div>
+            <div class="dm-sans loginlink"><a href="ps_loginpage.html">Already have an account? Login.</a></div>
+        </form>
+    </div>
+</body>
+</html>

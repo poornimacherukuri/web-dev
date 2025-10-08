@@ -1,0 +1,71 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.demo{
+    font-size: 40px;
+    color: black;
+    height: 100px;
+    width: 150px;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: myani 10s linear infinite;
+}
+
+@keyframes myani{
+    100%{
+        color: red;
+        background-color: black;
+    }
+}
+
+.parent{
+    position: relative;
+    font-size: 40px;
+    color: black;
+    height: 100px;
+    width: 150px;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    /* animation: myani1 10s linear infinite; */
+}
+.child{
+    position: absolute;
+    background-color: blue;
+    color: red;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: -150px;
+    overflow: hidden;
+    animation: myani1 10s linear infinite;
+}
+.child1{
+    position: absolute;
+    background-color: black;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: 150px;
+    animation: myani2 10s linear infinite;
+}
+@keyframes myani1 {
+    100%{
+        left: 150px;
+    }
+}
+@keyframes myani2 {
+    100%{
+        left:-150px;
+    }
+}

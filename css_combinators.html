@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>Combinators</title>
+        <!--Used to select some sort of elements in no-time
+        They are of 4types:
+        " "(space): Selects All the children inside the parent which matches given child till deeper levels.
+        ">": Selects all the childs which are in the first level.(doesnot select deeper level elements)
+        "+": Selects the sibling elements which exists right after the given elements
+        "~": Selects all the siblings to the div-->
+        <style>
+            .Parent p{ /*div p{}*/
+                color: red;
+            }
+            .Parent1>p{
+                color: green;
+            }
+            div+p{ /*this indicates that paragraph next to the division. other elements than para can also be used*/
+                color: aqua;
+            }
+            .Parent1~p{
+                color: brown;
+            }
+            .Parent1~h5{
+                color: blueviolet;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>Heading out of parent</h3>
+        <p>Paragraph out of parent</p>
+        <div class="Parent">
+            <p>This is a paragraph-1.</p>
+            <h1>This is a heading</h1>
+            <p>This is also a paragraph-2.</p>
+            <div>
+                <p>This is a para(inner)</p>
+            </div>
+            <h2>This is also a heading.</h2>
+        </div>
+        <p>This is also a paragraph out of parent</p>
+        <h4>This is also a heading out of parent</h4><br>
+        <p>Yooooo</p>
+        <div class="Parent1">
+            <p>This is a paragraph-1.</p>
+            <h1>This is a heading</h1>
+            <p>This is also a paragraph-2.</p>
+            <div>
+                <p>This is a para(inner)</p>
+            </div></div>
+            <p>Poornima</p>
+            <h5>hello</h5>
+            <p>Thub</p>
+    </body>
+</html>

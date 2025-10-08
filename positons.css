@@ -1,0 +1,55 @@
+.parent1{
+    width: 100%;
+    height: 300px;
+    background-color: red;
+}
+.parent2{
+    width: 100%;
+    height: 300px;
+    background-color: greenyellow;
+}
+.child1{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    position: relative;
+    top: 80px;
+    left: 50%;
+    top: -60px; /*negative value in top is similar to positive value in bottom*/
+}
+.child3{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    position: fixed;/*goes fixed with the screen, irrespective of parent*/
+    right: 30px;
+    bottom: 30px;
+}
+.parent3{
+    width: 100%;
+    height: 300px;
+    background-color: yellow;
+    position: relative;
+}
+.child2{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position:absolute;/*while using abs in child, relative is to be given to the parent. orelse, it takes the body tag as default*/
+    top: 40px;
+}
+.parent4{
+    width: 100%;
+    height: 100px;
+    background-color: rebeccapurple;
+    border: 3px solid black;
+    position: sticky;
+    top: 2px;
+}
+/*Here, parent3(yellow)  overlaps parent4(purple) coz for the parent3, we have given relative*/
+.parent5{
+    width: 100%;
+    height: 900px;
+    background-color: brown;
+}
+/*position:static ----- default position. position cant be changed even if top,left,bottom,right are given.*/

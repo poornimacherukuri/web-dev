@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>Task</title>
+        <style>
+            .one{
+                width: 200px;
+                height: 200px;
+                background-color: red;
+            }
+        </style>
+        <script>
+            function up(){
+                document.getElementsByTagName("div")[2].style= "position:relative; bottom:150px"
+            }
+            function down(){
+                document.getElementsByTagName("div")[2].style= "position:relative; top:150px"
+            }
+            function right(){
+                document.getElementsByTagName("div")[2].style= "position:relative; left:150px"
+            }
+            function left(){
+                document.getElementsByTagName("div")[2].style= "position:relative; right:150px"
+            }
+        </script>
+    </head>
+    <body>
+        <div>
+            <button onclick="up()">Up</button>
+            <button onclick="down()">Down</button>
+            <button onclick="right()">Right</button>
+            <button onclick="left()">Left</button>
+        </div>
+        <div style="display: flex; justify-content: center; align-items: center;">
+            <div class="one"></div>
+        </div>
+        
+    </body>
+</html>

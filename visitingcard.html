@@ -1,0 +1,187 @@
+<html>
+    <head>
+        <title>My visiting card</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Pacifico&display=swap" rel="stylesheet">
+        <style>
+            body{
+                background-color: black;
+            }
+            .front{
+                width: 500px;
+                height: 300px;
+                box-shadow: 0 0 6px 3px #ededa1, 0 0 12px 3px #cccc83, 0 0 18px 3px #bbbb50;
+                border-radius: 20px 20px 20px 20px;
+                position: relative;
+                top: 100px;
+                background-color: white;
+            }
+            .img1{
+                position: relative;
+                top: 70px;
+                left: 0px;
+                width: 100%;
+                height: 50%;
+                background-size: cover;
+            }
+            .back{
+                width: 500px;
+                height: 300px;
+                box-shadow: 0 0 6px 3px #ededa1, 0 0 12px 3px #cccc83, 0 0 18px 3px #bbbb50;
+                border-radius: 20px 20px 20px 20px;
+                position: relative;
+                top: 150px;
+                overflow: hidden;
+                background-color: white;
+            }
+        .back::before{
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background-color: green;
+            border-radius: 50%;
+            z-index: 0;
+        }
+        .back::after {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background-color: green;
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .back::before {
+            top: -50px;
+            right: -50px;
+        }
+
+        .back::after {
+            bottom: -50px;
+            left: -50px;
+        }
+            .img2{
+                position: relative;
+                top: -75px;
+                left: 110px;
+                width: 140px;
+                height: 130px;
+                background-size: cover;
+                border-radius: 50%;
+                border: 1px solid #004d40;
+            }
+            .uimg{
+                position: relative;
+                top: 80px;
+                right: 200px;
+                color: #FFA500;
+                font-size: 44px;
+            }
+            .name{
+                position: relative;
+                top: 55px;
+                right: 60px;
+                color:#004d40;
+            }
+            .role{
+                position: relative;
+                top: 60px;
+                right: 50px;
+                color: #6C757D;
+            }
+            .libre-baskerville-bold {
+                font-family: "Libre Baskerville", serif;
+                font-weight: 700;
+                font-style: normal;
+                font-size: 22px;
+            }
+            .eimg{
+                position: relative;
+                top: 91px;
+                right: 200px;
+                color: yellowgreen;
+            }
+            .libre-baskerville-regular {
+                font-family: "Libre Baskerville", serif;
+                font-weight: 400;
+                font-style: normal;
+            }
+            .email{
+                position: relative;
+                top: 71px;
+                right: 75px;
+                color: #004d40;
+            }
+            .pimg{
+                position: relative;
+                top: 82px;
+                right: 200px;
+                color: yellowgreen;
+            }
+            .phone{
+                position: relative;
+                top:65px;
+                right: 125px;
+                color: #004d40;
+            }
+            .limg{
+                position: relative;
+                top: 78px;
+                right: 200px;
+                color: yellowgreen;
+            }
+            .location{
+                position: relative;
+                top: 58px;
+                right: 55px;
+                color: #004d40;
+            }
+            .linkedin{
+                position: relative;
+                top: -30px;
+                right: 40px;
+                color: #0077B5;
+                font-size: 23px;
+            }
+            .facebook{
+                position: relative;
+                top: -30px;
+                right: 30px;
+                color: #1877F2;
+                font-size: 23px;
+            }
+            .twitter{
+                position: relative;
+                top: -30px;
+                right: 20px;
+                color: #1DA1F2;
+                font-size: 23px;
+            }
+            .ig{
+                position: relative;
+                top: -30px;
+                right: 10px;
+                color: #E1306C;
+                font-size: 23px;
+            }
+        </style>
+    </head>
+    <body>
+        <center><div class="front"><img src="thub logo.png" alt="TechnicalHub logo" class="img1"></div></center>
+        <center><div class="back"><!--<i class="fa-solid fa-user-tie uimg"></i>--><div class="libre-baskerville-bold name">Poornima Devi Cherukuri</div>
+        <div class="role">Full Stack Trainee</div><i class="fa-solid fa-square-envelope eimg"></i>
+        <div class="libre-baskerville-regular email">poornima2186@gmail.com</div>
+        <i class="fa-solid fa-phone pimg"></i>
+        <div class="libre-baskerville-regular phone">+91 9248756223</div>
+    <i class="fa-solid fa-location-dot limg"></i>
+<div class="libre-baskerville-regular location">Kakinada,Andhra Pradesh,India</div>
+<i class="fa-brands fa-linkedin linkedin"></i>
+<i class="fa-brands fa-facebook facebook"></i>
+<i class="fa-brands fa-square-twitter twitter"></i>
+<i class="fa-brands fa-square-instagram ig"></i><img src="StudentPhoto.jpeg" class="img2"></div></center>
+    </body>
+</html>

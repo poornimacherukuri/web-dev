@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vertical Debit Card</title>
+<style>
+  body {
+    background: #ececec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  .card {
+    width: 320px;
+    height: 480px;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #003366 20%, #0059b3 80%);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    color: white;
+    padding: 40px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  /* Glossy reflection */
+  .card::before {
+    content: "";
+    position: absolute;
+    top: -60px;
+    left: -60px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    transform: rotate(45deg);
+    pointer-events: none;
+  }
+
+  /* Bank name */
+  .bank-name {
+    font-weight: 700;
+    font-size: 1.3em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    user-select: none;
+    margin-bottom: 25px;
+  }
+
+  /* Decorative boxes container */
+  .decorative-boxes {
+    position: absolute;
+    top: 100px;
+    right: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    user-select: none;
+  }
+  /* Each small box */
+  .box {
+    width: 28px;
+    height: 28px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    transform-origin: center;
+    transition: background 0.3s;
+  }
+  /*.box:nth-child(1) { transform: rotate(5deg); }
+  .box:nth-child(2) { transform: rotate(-3deg); }
+  .box:nth-child(3) { transform: rotate(6deg); }
+  .box:nth-child(4) { transform: rotate(-4deg); }*/
+
+  /* Chip */
+  .chip {
+  width: 70px;
+  height: 55px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow:
+    0 2px 6px rgba(0,0,0,0.3);
+}
+
+.chip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+  /* Card Number */
+  .card-number {
+    font-size: 1.5em;
+    letter-spacing: 4px;
+    font-weight: 700;
+    text-shadow:
+      1px 1px 1px rgba(0,0,0,0.6),
+      -1px -1px 1px rgba(255,255,255,0.2);
+    user-select: none;
+  }
+
+  /* Card Holder and Valid Thru */
+  .card-info {
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1.3px;
+    font-size: 0.9em;
+    user-select: none;
+  }
+  .card-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .label {
+    font-weight: 300;
+    font-size: 0.75em;
+    opacity: 0.7;
+  }
+
+  /* Logo */
+  .logo {
+    font-weight: 900;
+    font-size: 2.3em;
+    font-family: 'Arial Black', Gadget, sans-serif;
+    text-align: right;
+    user-select: none;
+    letter-spacing: 3px;
+    margin-top: 15px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card" role="region" aria-label="Debit card">
+  <div class="bank-name" aria-label="Bank name">National Bank</div>
+
+  <div class="decorative-boxes" aria-hidden="true">
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+  </div>
+
+<div class="chip" aria-hidden="true">
+  <img src="../WEB Development/chip.png" alt="Chip" />
+</div>
+
+
+  <div class="card-number" aria-label="Card number">
+    <span>1234</span> <span>5678</span> <span>9012</span> <span>3456</span>
+  </div>
+
+  <div class="card-info">
+    <div>
+      <div class="card-holder" aria-label="Card holder name">Poornima Devi Cherukuri</div>
+      <div class="label">Card Holder</div>
+    </div>
+    <div>
+      <div class="valid-thru" aria-label="Valid thru date">12/30</div>
+      <div class="label">Valid Thru</div>
+    </div>
+  </div>
+
+  <div class="logo" aria-label="Card network">VISA</div>
+</div>
+
+</body>
+</html>

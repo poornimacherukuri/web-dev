@@ -1,0 +1,100 @@
+body{
+    margin: 0px;
+}
+
+.inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: medium;
+}
+.nav{
+    width: 100%;
+    height: 152px;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 500;
+    font-size: 15px;
+    box-shadow: 1px 1px 2px 2px rgb(229, 229, 229);
+}
+.logo{
+    position: relative;
+    left:96px;
+}
+.right{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    position: relative;
+    right: 196px;
+}
+.home,.skills,.s1,.s2,.s3,.s4{
+    height: 37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home{
+    width: 68px;
+    background-color: #ffb400;
+    border-radius: 4px;
+}
+.skills{
+    width: 35px;
+}
+.s1{
+    width: 67px;
+}
+.s2{
+    width: 55px;
+}
+.s3{
+    width: 125px;
+}
+.s4{
+    width: 54px;
+}
+.mid{
+    width: 100%;
+    height: 630px;
+}
+.text1{
+    position: absolute;
+    bottom: 450px;
+    left: 150px;
+    font-weight: 700;
+    font-size: 60px;
+}
+.text2{
+    position: absolute;
+    bottom: 330px;
+    left: 150px;
+    font-weight: 400;
+    font-size: 20px;
+    color: #767676;
+}
+.mid img{
+    position: absolute;
+    right: 0px;
+    bottom: 70px;
+}
+.projects{
+    width: 100%;
+    height: 600px;
+    background-color: aliceblue;
+}
+.mid button{
+    width: 150px;
+    height: 50px;
+    background-color: #ffb400;
+    border: none;
+    position: absolute;
+    bottom: 180px;
+    left: 150px;
+    font-size: 15px;
+    border-radius: 5px;
+}

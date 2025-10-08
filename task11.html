@@ -1,0 +1,493 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Manishiii</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f8ff;
+      margin: 0;
+    }
+
+    .container {
+      position: relative;
+      top: -250px;
+    }
+
+    .hair {
+      width: 300px;
+      height: 300px;
+      background-color: black;
+      border-radius: 50%;
+      position: absolute;
+      top: -70px;
+      left: -25px;
+      z-index: 0;
+    }
+
+    .face {
+      width: 250px;
+      height: 250px;
+      background-color: #ffcc99;
+      border-radius: 50%;
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .eye {
+      width: 50px;
+      height: 50px;
+      background-color: white;
+      border: 1px solid black;
+      border-radius: 50%;
+      position: absolute;
+      top: 80px;
+    }
+
+    .eye.left {
+      left: 60px;
+    }
+
+    .eye.right {
+      right: 60px;
+    }
+
+    .pupil {
+      width: 20px;
+      height: 20px;
+      background-color: black;
+      border-radius: 50%;
+      position: absolute;
+      top: 20px;
+      left: 15px;
+    }
+
+    .eyebrow {
+      width: 50px;
+      height: 10px;
+      background-color: black;
+      border-radius: 20px;
+      position: absolute;
+      top: 60px;
+    }
+
+    .eyebrow.left {
+      left: 55px;
+    }
+
+    .eyebrow.right {
+      right: 60px;
+    }
+
+    .earline {
+      width: 20px;
+      height: 25px;
+      background-color: #e6b88e;
+      border-radius: 50%;
+      position: absolute;
+      top: 20px;
+      left: 15px;
+    }
+
+    .ear.left .earline {
+      left: 10px;
+    }
+
+    .ear.right .earline {
+      right: 10px;
+      left: auto;
+    }
+
+    .nose {
+      width: 20px;
+      height: 30px;
+      background-color: #ffcc99;
+      border: 1px solid black;
+      border-radius: 20px;
+      position: absolute;
+      top: 130px;
+      left: 115px;
+    }
+
+    .mouth {
+      width: 70px;
+      height: 30px;
+      background-color: #d46a6a;
+      border-radius: 0 0 60px 60px;
+      position: absolute;
+      bottom: 30px;
+      left: 95px;
+      z-index: 2;
+    }
+
+    .ear {
+      width: 50px;
+      height: 60px;
+      background-color: #ffcc99;
+      border-radius: 50%;
+      position: absolute;
+      top: 100px;
+      z-index: 1;
+    }
+
+    .ear.left {
+      left: -25px;
+    }
+
+    .ear.right {
+      right: -25px;
+    }
+
+    .neck {
+      width: 80px;
+      height: 60px;
+      background-color: #ffcc99;
+      position: absolute;
+      top: 242px;
+      left: 85px;
+      z-index: 0;
+    }
+
+    .shirt {
+      width: 250px;
+      height: 250px;
+      background-color: rgb(175, 208, 234);
+      position: absolute;
+      top: 300px;
+      left: 0px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      z-index: -1;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+    }
+
+    .belt {
+      width: 100%;
+      height: 30px;
+      background-color: #514444;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      border-radius: 0 0 10px 10px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+
+    .buckle {
+      width: 40px;
+      height: 20px;
+      background-color: gold;
+      border: 3px solid black;
+      position: absolute;
+      bottom: 5px;
+      left: calc(50% - 20px);
+      z-index: 1;
+    }
+
+    .button {
+      width: 12px;
+      height: 12px;
+      background-color: black;
+      border-radius: 50%;
+      position: absolute;
+      left: 124px;
+    }
+
+    .button.top { top: 70px; }
+    .button.middle { top: 100px; }
+    .button.middle1 { top: 130px; }
+    .button.middle2 { top: 160px; }
+    .button.bottom { top: 190px; }
+
+    .pocket {
+      width: 50px;
+      height: 60px;
+      background-color: #a8d3f3;
+      border: 1px solid black;
+      position: absolute;
+      top: 70px;
+      right: 30px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      box-shadow: inset 0 0 3px rgba(0,0,0,0.3);
+    }
+
+    .shirt-line {
+      width: 2px;
+      height: 95%;
+      background-color: black;
+      position: absolute;
+      top: 0;
+      left: 120px;
+    }
+
+    .sleeve {
+      width: 60px;
+      height: 50px;
+      background-color: rgb(175, 208, 234);
+      position: absolute;
+      top: 0px;
+      z-index: 1;
+    }
+
+    .sleeve-left {
+      left: -35px;
+    }
+
+    .sleeve-right {
+      right: -35px;
+    }
+
+    .arm {
+      width: 200px;
+      height: 40px;
+      background-color: #ffcc99;
+      position: absolute;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+      z-index: -1;
+    }
+
+    .left-arm {
+      left: -200px;
+      top: 0px;
+      border-top-right-radius: 10px;
+      border-bottom-right-radius: 10px;
+    }
+
+    .right-arm {
+      right: -200px;
+      top: 0px;
+      border-top-left-radius: 10px;
+      border-bottom-left-radius: 10px;
+    }
+
+    .shorts {
+      width: 250px;
+      height: 150px;
+      background-color: rgb(103, 78, 54);
+      position: absolute;
+      top: 550px;
+      left: 0;
+      border-radius: 10px 10px 10px 10px;
+      z-index: -2;
+    }
+
+    .shorts-line {
+      width: 2px;
+      height: 70%;
+      background-color: black;
+      position: absolute;
+      top: 42px;
+      left: 120px;
+    }
+
+    .legs {
+      position: absolute;
+      top: 630px;
+      left: 50px;
+      display: flex;
+      gap: 50px;
+      z-index: -3;
+    }
+
+    .leg {
+      width: 50px;
+      height: 300px;
+      background-color: #ffcc99;
+      position: relative;
+      border-radius: 10px;
+    }
+
+    .sock {
+      width: 100%;
+      height: 40px;
+      background-color: white;
+      position: absolute;
+      bottom: 40px;
+      border-radius: 3px;
+    }
+
+    .shoe {
+      width: 60px;
+      height: 50px;
+      background-color: rgba(42, 10, 10, 0.745);
+      position: absolute;
+      bottom: -2px;
+      right: -5px;
+      border-radius: 5px;
+    }
+
+    .detailed-hand {
+      position: absolute;
+      top: -10px;
+      z-index: 1;
+    }
+
+    .detailed-right-hand {
+      right: 450px;
+    }
+
+    .detailed-left-hand {
+      left: 450px;
+      transform: scaleX(-1); /* mirror hand */
+    }
+
+    .hand-structure {
+      width: 60px;
+      height: 60px;
+      background-color: #ffcc99;
+      position: relative;
+      /*border: 2px solid #000;*/
+      border-radius: 5px;
+      border-bottom-right-radius: 20px;
+      border-top-right-radius: 20px;
+      top: -2px;
+      left: 4px;
+    }
+
+    .thumb {
+      width: 15px;
+      height: 25px;
+      background-color: #ffcc99;
+      position: absolute;
+      top: -23px;
+      left: 25px;
+      /*border: 2px solid #000;*/
+      border-radius: 6px;
+    }
+
+    .fingers {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      position: absolute;
+      left: 759px;
+      top: 2px;
+    }
+
+    /* Base finger style */
+    .finger {
+      background-color: #ffcc99;
+      /*border: 2px solid #000;*/
+      border-radius: 4px;
+      border-top-left-radius: 0%;
+      border-bottom-left-radius: 0%;
+    }
+
+    /* Right hand finger sizes */
+    .detailed-right-hand .finger1 {
+      width: 30px;
+      height: 12px;
+    }
+    .detailed-right-hand .finger2 {
+      width: 40px;
+      height: 12px;
+    }
+    .detailed-right-hand .finger3 {
+      width: 30px;
+      height: 12px;
+    }
+    .detailed-right-hand .finger4 {
+      width: 20px;
+      height: 12px;
+    }
+
+    /* Left hand finger sizes */
+    .detailed-left-hand .finger1 {
+      width: 30px;
+      height: 12px;
+    }
+    .detailed-left-hand .finger2 {
+      width: 40px;
+      height: 12px;
+    }
+    .detailed-left-hand .finger3 {
+      width: 30px;
+      height: 12px;
+    }
+    .detailed-left-hand .finger4 {
+      width: 20px;
+      height: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hair"></div>
+    <div class="face">
+      <div class="eyebrow left"></div>
+      <div class="eyebrow right"></div>
+      <div class="ear left"><div class="earline"></div></div>
+      <div class="ear right"><div class="earline"></div></div>
+      <div class="eye left"><div class="pupil"></div></div>
+      <div class="eye right"><div class="pupil"></div></div>
+      <div class="nose"></div>
+      <div class="mouth"></div>
+      <div class="neck"></div>
+
+      <div class="shirt">
+        <div class="sleeve sleeve-left"></div>
+        <div class="sleeve sleeve-right"></div>
+        <div class="belt"></div>
+        <div class="buckle"></div>
+        <div class="button top"></div>
+        <div class="button middle"></div>
+        <div class="button middle1"></div>
+        <div class="button middle2"></div>
+        <div class="button bottom"></div>
+        <div class="shirt-line"></div>
+        <div class="arm left-arm"></div>
+        <div class="arm right-arm"></div>
+        <div class="pocket"></div>
+
+        <!-- Right hand -->
+        <div class="detailed-hand detailed-right-hand">
+          <div class="hand-structure">
+            <div class="thumb"></div>
+            <div class="fingers">
+              <div class="finger finger1"></div>
+              <div class="finger finger2"></div>
+              <div class="finger finger3"></div>
+              <div class="finger finger4"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Left hand -->
+        <div class="detailed-hand detailed-left-hand">
+          <div class="hand-structure">
+            <div class="thumb"></div>
+            <div class="fingers">
+              <div class="finger finger1"></div>
+              <div class="finger finger2"></div>
+              <div class="finger finger3"></div>
+              <div class="finger finger4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shorts"><div class="shorts-line"></div></div>
+
+    <div class="legs">
+      <div class="leg left-leg">
+        <div class="sock"></div>
+        <div class="shoe"></div>
+      </div>
+      <div class="leg right-leg">
+        <div class="sock"></div>
+        <div class="shoe"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

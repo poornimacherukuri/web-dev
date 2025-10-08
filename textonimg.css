@@ -1,0 +1,164 @@
+/*image size=div size*/
+.Mydiv{
+    width: 500px;
+    height: 400px;
+    border: 2px solid red;
+    background-image:url("../../../Pictures/exampleimg.jpg");
+}
+/*if div size>image size, same image will be repeated until the div sspace gets completely occupied*/
+.Mydiv1{
+    width: 1000px;
+    height: 1000px;
+    border: 2px solid green;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+}
+/*To stop repetition, background-repeat s to be given no-repeat*/
+.Mydiv2{
+    width: 1000px;
+    height: 1000px;
+    border: 2px solid black;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+}
+/*To repeat only horizontally, background repeat should be given repeat-x*/
+.Mydiv3{
+    width: 1000px;
+    height: 1000px;
+    border: 2px solid yellow;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: repeat-x;
+}
+/* To repeat image Vertically: repeat-y*/
+.Mydiv4{
+    width: 1000px;
+    height: 1000px;
+    border: 2px solid pink;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: repeat-y;
+}
+/*To adjust image size according to the div size, no matter what the image size is(large or small)
+background-size: width height is used*/
+.Mydiv5{
+    width:200px;
+    height: 200px;
+    border: 2px dotted rebeccapurple;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+/*The image can either be stretched or shrinked according to div size*/
+.Mydiv6{
+    width: 1000px;
+    height: 1000px;
+    border: 2px dotted rebeccapurple;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+/*Instead of giving % values, we can use contain and cover
+cover:100% width, 100% height
+cover: if page is shrinked or enlarged, the image doesn't get adjusted accordingly*/
+.Mydiv7{
+    width: 100%;
+    height: 100%;
+    border: 2px dotted rebeccapurple;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/*contain: if we shrink or enlarge the page, the image gets adjusted according to the page size*/
+.Mydiv8{
+    width: 100%;
+    height: 100%;
+    border: 2px dotted rebeccapurple;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+/*Images can be adjusted in 9 positions like a matrix
+background-position:column row
+column: top,center,bottom
+row: left,center,right*/
+.Mydiv9{
+    width: 100%;
+    height:100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: top left;
+}
+.Mydiv10{
+    width:100%;
+    height: 100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: top center;
+}
+.Mydiv11{
+    width: 100%;
+    height: 100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: top right;
+}
+.Mydiv12{
+    width: 100%;
+    height: 100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: center left;
+}
+.Mydiv13{
+    width: 100%;
+    height:100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.Mydiv14{
+    width: 100%;
+    height: 100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: center right;
+}
+.Mydiv15{
+    width: 100%;
+    height: 100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: bottom left;
+}
+.Mydiv16{
+    width: 100%;
+    height: 100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: bottom center;
+}
+.Mydiv17{
+    width: 100%;
+    height: 100%;
+    border: 3px groove violet;
+    background-image: url("../../../Pictures/exampleimg.jpg");
+    background-repeat: no-repeat;
+    background-position: bottom right;
+}
+/*gif format files can also be added*/
+.Mydiv18{
+    width: 800px;
+    height: 400px;
+    border: 3px double teal;
+    background-image: url("../bird-wings-flying-feature.gif");
+    filter: blur(10px);/*blurs the image*/
+}
+/* font-size: 100px;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;*/

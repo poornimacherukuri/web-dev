@@ -1,0 +1,90 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 100svh;
+    transform: perspective(100px);
+}
+
+.cube{
+    position: relative;
+    height: 300px;
+    width: 300px;
+    /* border: 2px solid white; */
+    animation: rotate 5s linear infinite;
+    transform-style: preserve-3d;
+}
+
+.cube div{
+    /* width: 100%;
+    height: 100%;
+    position: absolute; */
+    /* border: 2px solid white; */
+    /* opacity: 0.7; */
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+@keyframes rotate {
+    100%{
+        transform: rotateX(360deg) rotateY(360deg);
+    }
+}
+
+.left{
+    border: 2px solid white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: green;
+    transform: rotateY(90deg) translateZ(150px);
+}
+.right{
+    border: 2px solid white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: blue;
+    transform: rotateY(-90deg) translateZ(150px);
+}
+.top{
+    border: 2px solid white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: white;
+    transform: rotateX(90deg) translateZ(150px);
+}
+.bottom{
+    border: 2px solid white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: yellow;
+    transform: rotateX(90deg) translateZ(-150px);
+}
+.front{
+    border: 2px solid white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: red;
+    transform: translateZ(150px);
+}
+.back{
+    border: 2px solid white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: orange;
+    transform: translateZ(-150px);
+}
+
+.child{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    background-color: bisque;
+}

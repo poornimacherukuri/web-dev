@@ -1,0 +1,107 @@
+<html>
+    <head>
+        <title>Grid in CSS</title>
+        <style>
+            /*if grid and flex are applied at the same time, it automatically gets divided into 3*3(9parts) or else, we have to give the number of parts to be divided (m*n)-- m rows, n columns
+            grid-template rows(or)columns: 1fr x no.of rows(or)columns */
+            .parent{
+                width: 100%;
+                height: 700px;
+                border: 3px solid black;
+                color: white;
+                font-size: 40px;
+                display: grid;
+                grid-template-rows: 1fr 1fr 1fr 1fr;
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+            .child1{
+                width:100px;
+                height: 100px;
+                background-color: red;
+                align-self: center;/*start,end*/
+                justify-self: center;/*start,end*/
+            }
+            .child2{
+                width:100px;
+                height: 100px;
+                background-color: brown;
+            }
+            .child3{
+                width:100px;
+                height: 100px;
+                background-color: green;
+            }
+            .child4{
+                width:100px;
+                height: 100px;
+                background-color: yellow;
+            }
+            .child5{
+                width:100px;
+                height: 100px;
+                background-color: navy;
+            }
+            .parent1{
+                width: 100%;
+                height: 700px;
+                border: 3px solid black;
+                color: rgb(255,255,255);
+                font-size: 40px;
+                display: grid;
+                grid-template-rows: 2fr 1fr 2fr;
+                grid-template-columns: 1fr 2fr 1fr;
+                /*grid-template-columns: repeat(100,1fr); -----> No need to write 1fr for 100 times*/
+                background-color: peru;
+            }
+            .child{
+                border: 2px solid black;
+            }
+            .parent2{
+                width: 800px;
+                height: 300px;
+                display: grid;
+                grid-template-rows: 1fr 1fr;
+                grid-template-columns: 1fr 1fr;
+                border: 1px solid black;
+            }
+            .c1,.c2,.c3,.c4{
+                width: 100px;
+                height: 100px;
+                background-color: bisque;
+                font-size: 20px;
+                color: aliceblue;
+                border: 1px dashed navy;
+            }
+            .c1{
+                justify-self: center;
+                align-self: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="parent">
+            <div class="child1">1</div>
+            <div class="child2">2</div>
+            <div class="child3">3</div>
+            <div class="child4">4</div>
+            <div class="child5">5</div>
+        </div>
+        <div class="parent1">
+            <div class="child">1</div>
+            <div class="child">2</div>
+            <div class="child">3</div>
+            <div class="child">4</div>
+            <div class="child">5</div>
+            <div class="child">6</div>
+            <div class="child">7</div>
+            <div class="child">8</div>
+            <div class="child">9</div>
+        </div>
+        <div class="parent2">
+            <div class="c1">1</div>
+            <div class="c2">2</div>
+            <div class="c3">3</div>
+            <div class="c4">4</div>
+        </div>
+    </body>
+</html>

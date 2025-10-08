@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <title>Gradients</title>
+        <!--gardients: fading or changing from one color to other without any larger difference
+        three types: linear gradient, radial gardient, conic gradient-->
+        <style>
+            /*Linear-gradient:*/
+            .l1{
+                width: 300px;
+                height: 400px;
+                background-image: linear-gradient(red,pink,white);
+            }
+            /*by default, the linear gradient will be towards the bottom direction(to bottom). we can even change direction
+            syntax: background-image: linear-gradient(to direction, color1,color2,color3,.......color n)*/
+            .l2{
+                width: 300px;
+                height: 400px;
+                position: relative;
+                left: 310px;
+                border: 1px solid black;
+                background-image: linear-gradient(to left,rgb(203, 101, 101),pink,white);/*top and bottom can also be used.*/
+            }
+            /*gradients can also be given in diagonal directions(top left,top right,bottom left,bottom right)*/
+            .l3{
+                width: 300px;
+                height: 400px;
+                background-image: linear-gradient(to top right, yellow,rgb(176, 176, 93),rgb(228, 228, 228));
+            }
+            /*Radial gradient: circle starts at the center of the div*/
+            .r1{
+                width: 350px;
+                height: 350px;
+                background-image: radial-gradient(pink,rgb(91, 91, 172),rgb(218, 192, 126));
+            }
+            .r2{
+                width: 300px;
+                height: 300px;
+                position: relative;
+                left: 360px;
+                background-image: radial-gradient(red,black 60%);/*black will be occupied from 60% if % not given, by default it gets divided into equal areas*/
+            }
+            /*to repeat own gradient for multiple number of times, we have to use repeating-radial-gradient*/
+            .r3{
+                width: 300px;
+                height: 300px;
+                background-image: repeating-radial-gradient(red 5%,blue 10%,green 15%);
+                border-radius: 50%;
+                /*red 5% occupies from 0-5,blue 10%(5+5) occupies from 5-10, green 15% (10+5) occupies from 10-15*/
+            }
+            /*conic-gradient: starting point can be set anywhere in the div*/
+            .c1{
+                width: 300px;
+                height: 300px;
+                background-image: conic-gradient(rgb(188, 50, 50),rgb(128, 56, 56),rgb(195, 143, 47),rgb(181, 181, 61));
+                /*by default, it starts from center*/
+            }
+            /*to change  starting point,*/
+            .c2{
+                width: 300px;
+                height: 300px;
+                background-image: conic-gradient(at 60% 40%,rgb(214, 160, 214),rgb(217, 100, 217),rgb(152, 77, 152),rgb(111, 80, 141))
+            }
+        </style>
+    </head>
+    <body>
+        <div class="l1">
+        <div class="l2"></div></div>
+        <div class="l3"></div>
+        <div class="r1"><div class="r2"></div></div>
+        <div class="r3"></div>
+        <div class="c1"></div>
+        <div class="c2"></div>
+    </body>
+</html>

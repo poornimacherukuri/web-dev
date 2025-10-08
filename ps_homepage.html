@@ -1,0 +1,135 @@
+<html>
+    <head>
+        <title>ClarifyMe</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Creepster&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400..700;1,400..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Pacifico&family=Playpen+Sans+Hebrew:wght@100..800&family=Rowdies:wght@300;400;700&display=swap" rel="stylesheet">
+        <style>
+            body{
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            background-color: rgb(223, 236, 247);
+            min-height: 100vh;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .rowdies-light{
+            font-family: "Rowdies", sans-serif;
+            font-weight: 300;
+            font-style: normal;
+            font-size: 50px;
+            color: white;
+            text-align: left;
+            padding: 15px;
+        }
+        .aal{
+            text-align: left;
+            color: white;
+            padding-left: 20px;
+            font-size: 20px;
+            position: relative;
+            top: -15px;
+            left: 14px;
+        }
+        .playpen-sans-hebrew{
+            font-family: "Playpen Sans Hebrew", cursive;
+            font-optical-sizing: auto;
+            font-weight: 100;
+            font-style: normal;
+        }
+        .home{
+            margin-top: 10px;
+            padding: 12px 24px;
+            font-size: 18px;
+            font-weight: 400;
+            color: white;
+            background-color: navy;
+            border-radius: 8px;
+            align-items: center;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .dm-sans{
+            font-family: "DM Sans", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            color: black;
+            font-size: 30px;
+            text-align: center;
+        }
+        .welcome{
+            color: black;
+            padding-top: 60px;
+        }
+        .getstarted{
+            margin-top: 30px;
+            padding: 12px 24px;
+            font-size: 18px;
+            font-weight: 600;
+            color: white;
+            background-color: navy;
+            border: none;
+            border-radius: 8px;
+        }
+        .getstarted:hover{
+            background-color: rgb(26, 26, 194);
+        }
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            background-color: navy;
+            padding-left: 6px;
+        }
+        .nav-left {
+            display: flex;
+            flex-direction: column;
+        }
+        .nav-right {
+            display: flex;
+            gap: 10px;
+        }
+        .footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background-color: aliceblue;
+            text-align: center;
+            padding: 8px 0;
+            font-size: 12px;
+            color: gray;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header class="nav">
+                <div class="nav-left">
+                    <div class="rowdies-light">ClarifyMe</div>
+                    <div class="aal playpen-sans-hebrew">Ask.Answer.Learn.</div>
+                </div>
+                <div class="nav-right">
+                    <a href="ps_homepage.html" class="home playpen-sans-hebrew">HOME</a>
+                    <a href="ps_homepage.html" class="home playpen-sans-hebrew">ABOUT US</a>
+                    <a href="ps_loginpage.html" class="home playpen-sans-hebrew">LOGIN</a>
+                </div></header>
+                <main style="text-align: center;">
+                    <div class="rowdies-light welcome" style="text-align: center;">Welcome to ClarifyMe!</div>
+                    <!--<div class="dm-sans">A platform for students<br>to post doubts and get answers<br>from faculty, anytime.</div>-->
+                    <p class="dm-sans">Struggling with a tough question? Don’t worry. <br>ClarifyMe connects you directly with your faculty <br>
+                        so you can ask, learn, and grow—on your schedule.</p>
+                        <a href="ps_registrationpage.html" class="playpen-sans-hebrew getstarted">Get Started</a></main>
+                        <footer class="dm-sans footer">&#169; 2025 ClarifyMe. Made for students, by students.</footer>
+        </div>
+    </body>
+</html>
